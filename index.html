@@ -4,18 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Ben Xiao — Senior Software Engineer，專注 Android、iOS、Flutter、行動支付與信用卡交易系統。">
-  <meta name="theme-color" content="#0b1020">
+  <meta name="theme-color" content="#f4f0e8">
   <meta property="og:title" content="Ben Xiao | Senior Software Engineer">
   <meta property="og:description" content="Android、iOS、Flutter、Mobile Payment & Credit Card Transactions">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="avatar.jpg">
-  <title>Ben Xiao | Senior Software Engineer</title>
-  <link rel="icon" href="avatar.jpg">
+  <title>Ben Xiao — Senior Software Engineer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171512'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia' font-size='27' fill='%23f4f0e8'%3EB%3C/text%3E%3Ccircle cx='50' cy='14' r='6' fill='%23e4572e'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要內容</a>
+  <div class="scroll-progress" aria-hidden="true"><span data-progress></span></div>
 
   <header class="site-header">
     <div class="container nav-wrap">
@@ -23,252 +23,174 @@
         <span class="brand-mark" aria-hidden="true">B</span>
         <span>Ben Xiao</span>
       </a>
-
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="sr-only">開啟選單</span>
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
+        <span class="sr-only">開啟選單</span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
-
       <nav id="site-nav" class="site-nav" aria-label="主要導覽">
-        <a href="#about">關於我</a>
-        <a href="#expertise">專業能力</a>
-        <a href="#experience">工作經歷</a>
-        <a href="#project">精選專案</a>
-        <a href="#contact">聯絡方式</a>
+        <a href="#about">關於</a>
+        <a href="#expertise">能力</a>
+        <a href="#experience">經歷</a>
+        <a href="#project">專案</a>
+        <a class="nav-cta" href="#contact">聯絡我 ↗</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Senior Software Engineer · DXC Technology</p>
-          <h1>把複雜需求，<br>做成穩定好用的<span>產品。</span></h1>
-          <p class="hero-lead">
-            我專注於 Android、iOS 與 Flutter 開發，並具備行動支付、信用卡交易、
-            系統分析設計與後端整合經驗。重視可維護性、資料一致性，以及產品在真實情境中的穩定性。
-          </p>
-
-          <div class="hero-actions">
-            <a class="button button-primary" href="#experience">查看工作經歷</a>
-            <a class="button button-secondary" href="https://github.com/ben060788" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="button button-secondary" href="https://www.linkedin.com/in/ben-xiao-303183190/" target="_blank" rel="noreferrer">LinkedIn</a>
-          </div>
-
-          <ul class="hero-tags" aria-label="核心技能">
-            <li>Android</li>
-            <li>iOS</li>
-            <li>Flutter</li>
-            <li>Mobile Payment</li>
-            <li>VoIP</li>
-          </ul>
+      <div class="container">
+        <div class="hero-meta">
+          <span>Portfolio / Résumé</span>
+          <span>Taiwan</span>
+          <span class="availability"><i aria-hidden="true"></i> Available for projects</span>
         </div>
 
-        <div class="hero-visual" aria-label="Ben Xiao 個人檔案摘要">
-          <div class="portrait-card">
-            <img src="avatar.jpg" alt="Ben Xiao 的個人頭像" width="720" height="720">
-            <div class="portrait-meta">
-              <div>
-                <strong>Ben Xiao</strong>
-                <span>Senior Software Engineer</span>
-              </div>
-              <span class="status"><i aria-hidden="true"></i>Available for projects</span>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Senior Software Engineer — DXC Technology</p>
+            <h1>Ben<br>Xiao<span aria-hidden="true">.</span></h1>
+            <p class="hero-subtitle">把複雜需求，做成穩定好用的數位產品。</p>
+            <p class="hero-lead">
+              專注 Android、iOS 與 Flutter 開發，具備行動支付、信用卡交易、
+              系統分析設計與後端整合經驗。重視可維護性、資料一致性，
+              以及產品在真實情境中的穩定性。
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#experience">查看工作經歷</a>
+              <a class="button button-line" href="https://github.com/ben060788" target="_blank" rel="noreferrer">GitHub ↗</a>
+              <a class="button button-line" href="https://www.linkedin.com/in/ben-xiao-303183190/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
             </div>
           </div>
-          <div class="floating-card floating-card-top" aria-hidden="true">&lt;flutter /&gt;</div>
-          <div class="floating-card floating-card-bottom" aria-hidden="true">payment · secure · stable</div>
+
+          <aside class="hero-panel" aria-label="個人摘要">
+            <p class="panel-label">Profile</p>
+            <dl>
+              <div><dt>Role</dt><dd>Senior Software Engineer</dd></div>
+              <div><dt>Company</dt><dd>DXC Technology</dd></div>
+              <div><dt>Focus</dt><dd>Mobile · Payment · VoIP</dd></div>
+              <div><dt>Stack</dt><dd>Android / iOS / Flutter</dd></div>
+              <div><dt>Experience</dt><dd>2017 — Present</dd></div>
+            </dl>
+            <p class="panel-note">Mobile + Backend<br>From API to deployment.</p>
+          </aside>
         </div>
       </div>
 
-      <div class="container">
-        <dl class="hero-stats">
-          <div>
-            <dt>2017 — Present</dt>
-            <dd>軟體與資訊系統實務經驗</dd>
-          </div>
-          <div>
-            <dt>Mobile + Backend</dt>
-            <dd>從 App、API 到部署的完整開發</dd>
-          </div>
-          <div>
-            <dt>Payment Systems</dt>
-            <dd>信用卡交易與支付安全整合</dd>
-          </div>
-        </dl>
+      <div class="skill-strip" aria-label="核心技能">
+        <div class="container skill-strip-inner">
+          <span>Android</span><i aria-hidden="true">✦</i>
+          <span>iOS</span><i aria-hidden="true">✦</i>
+          <span>Flutter</span><i aria-hidden="true">✦</i>
+          <span>Mobile Payment</span><i aria-hidden="true">✦</i>
+          <span>Credit Card</span><i aria-hidden="true">✦</i>
+          <span>VoIP</span>
+        </div>
       </div>
     </section>
 
     <section class="section" id="about">
-      <div class="container two-column">
-        <div>
-          <p class="section-kicker">01 / About</p>
-          <h2>橫跨行動端、後端與部署環節。</h2>
-        </div>
-        <div class="prose">
-          <p>
-            我喜歡把零散需求轉成有條理的服務，並親自完成從需求分析、介面與資料流設計，
-            到開發、測試及部署的完整循環。
-          </p>
-          <p>
-            實務經驗涵蓋 Flutter 跨平台應用、Android／iOS 原生開發、支付與加密整合、
-            REST API、資料庫、Docker 與 Synology NAS 自架服務。
-          </p>
-          <ul class="check-list">
-            <li>重視程式可讀性與長期維護成本</li>
-            <li>重視錯誤處理、資料一致性與交易穩定性</li>
-            <li>能同時理解產品需求、技術限制與部署環境</li>
-          </ul>
+      <div class="container editorial-grid">
+        <div class="section-label"><span>01</span><p>About</p></div>
+        <div class="section-content">
+          <h2>橫跨行動端、後端<br>與部署環節。</h2>
+          <div class="about-columns">
+            <p class="lead">我喜歡把零散需求轉成有條理的服務，並完成從需求分析、介面與資料流設計，到開發、測試及部署的完整循環。</p>
+            <div>
+              <p>實務經驗涵蓋 Flutter 跨平台應用、Android／iOS 原生開發、支付與加密整合、REST API、資料庫、Docker 與 Synology NAS 自架服務。</p>
+              <ul class="check-list">
+                <li>重視程式可讀性與長期維護成本</li>
+                <li>重視錯誤處理、資料一致性與交易穩定性</li>
+                <li>能同時理解產品需求、技術限制與部署環境</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-muted" id="expertise">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker">02 / Expertise</p>
-            <h2>用對工具，把想法落地。</h2>
+    <section class="section section-line" id="expertise">
+      <div class="container editorial-grid">
+        <div class="section-label"><span>02</span><p>Expertise</p></div>
+        <div class="section-content">
+          <div class="section-heading">
+            <h2>用對工具，<br>把想法落地。</h2>
+            <p>以行動開發為核心，延伸至支付、後端、資料與維運。</p>
           </div>
-          <p>以行動開發為核心，延伸至支付、後端、資料與維運。</p>
-        </div>
 
-        <div class="card-grid">
-          <article class="skill-card">
-            <span class="card-code">MOBILE</span>
-            <h3>行動應用開發</h3>
-            <p>跨平台與原生 App 開發，處理平台整合與複雜互動流程。</p>
-            <ul class="tag-list">
-              <li>Flutter / Dart</li><li>Android / Kotlin / Java</li>
-              <li>iOS / Swift / Objective-C</li><li>SwiftUI</li><li>MVP / MVVM</li>
-            </ul>
-          </article>
-
-          <article class="skill-card">
-            <span class="card-code">PAYMENT</span>
-            <h3>支付與系統整合</h3>
-            <p>信用卡交易、支付安全與第三方服務串接。</p>
-            <ul class="tag-list">
-              <li>Credit Card Transactions</li><li>Payment Encryption</li>
-              <li>SoftPOS SDK</li><li>REST API</li><li>VoIP / pjsip</li>
-            </ul>
-          </article>
-
-          <article class="skill-card">
-            <span class="card-code">BACKEND</span>
-            <h3>後端與資料</h3>
-            <p>服務端邏輯、資料模型與外部資料來源整合。</p>
-            <ul class="tag-list">
-              <li>PHP / Laravel</li><li>Dart Shelf</li><li>PostgreSQL</li>
-              <li>MySQL / SQLite / Oracle</li><li>Notion API</li>
-            </ul>
-          </article>
-
-          <article class="skill-card">
-            <span class="card-code">DEVOPS</span>
-            <h3>測試與部署</h3>
-            <p>自動化測試、容器化與自架服務維運。</p>
-            <ul class="tag-list">
-              <li>Docker / Compose</li><li>Synology NAS</li><li>CI/CD</li>
-              <li>Python Automation</li><li>Git / GitHub</li>
-            </ul>
-          </article>
+          <div class="skill-list">
+            <article class="skill-row">
+              <span class="skill-no">A</span>
+              <div><h3>行動應用開發</h3><p>跨平台與原生 App 開發，處理平台整合與複雜互動流程。</p></div>
+              <ul class="tag-list"><li>Flutter / Dart</li><li>Android / Kotlin / Java</li><li>iOS / Swift / Objective-C</li><li>SwiftUI</li><li>MVP / MVVM</li></ul>
+            </article>
+            <article class="skill-row">
+              <span class="skill-no">B</span>
+              <div><h3>支付與系統整合</h3><p>信用卡交易、支付安全與第三方服務串接。</p></div>
+              <ul class="tag-list"><li>Credit Card Transactions</li><li>Payment Encryption</li><li>SoftPOS SDK</li><li>REST API</li><li>VoIP / pjsip</li></ul>
+            </article>
+            <article class="skill-row">
+              <span class="skill-no">C</span>
+              <div><h3>後端與資料</h3><p>服務端邏輯、資料模型與外部資料來源整合。</p></div>
+              <ul class="tag-list"><li>PHP / Laravel</li><li>Dart Shelf</li><li>PostgreSQL</li><li>MySQL / SQLite / Oracle</li><li>Notion API</li></ul>
+            </article>
+            <article class="skill-row">
+              <span class="skill-no">D</span>
+              <div><h3>測試與部署</h3><p>自動化測試、容器化與自架服務維運。</p></div>
+              <ul class="tag-list"><li>Docker / Compose</li><li>Synology NAS</li><li>CI/CD</li><li>Python Automation</li><li>Git / GitHub</li></ul>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="section" id="experience">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker">03 / Experience</p>
+      <div class="container editorial-grid">
+        <div class="section-label"><span>03</span><p>Experience</p></div>
+        <div class="section-content">
+          <div class="section-heading">
             <h2>工作經歷</h2>
+            <p>從資訊系統、金融科技到大型企業行動應用服務。</p>
           </div>
-          <p>從資訊系統、金融科技到大型企業行動應用服務。</p>
+
+          <ol class="timeline">
+            <li class="timeline-item timeline-current">
+              <div class="timeline-date">2022.08 — Present</div>
+              <div>
+                <p class="company">DXC Technology</p>
+                <h3>Senior Software Engineer</h3>
+                <p class="role-note">負責 Android／iOS 應用、系統分析與設計、信用卡交易及支付加解密整合；並參與 Python 行動裝置自動化測試與離線 CI/CD 流程。</p>
+                <ul class="tag-list"><li>Android</li><li>iOS</li><li>Payment</li><li>System Design</li><li>CI/CD</li></ul>
+              </div>
+            </li>
+            <li class="timeline-item"><div class="timeline-date">2022.01 — 2022.07</div><div><p class="company">PChome Online Inc.</p><h3>Software Engineer</h3></div></li>
+            <li class="timeline-item"><div class="timeline-date">2019.07 — 2021.12</div><div><p class="company">21 Financial Technology Co., Ltd.</p><h3>Software Engineer</h3></div></li>
+            <li class="timeline-item"><div class="timeline-date">2018.12 — 2019.06</div><div><p class="company">ShanYing Technology Co., Ltd.</p><h3>Software Engineer</h3></div></li>
+            <li class="timeline-item"><div class="timeline-date">2017.08 — 2018.11</div><div><p class="company">DAYEH TAKASHIMAYA DEPARTMENT STORE, INC.</p><h3>MIS Engineer</h3></div></li>
+          </ol>
         </div>
-
-        <ol class="timeline">
-          <li class="timeline-item timeline-current">
-            <div class="timeline-date">2022.08 — Present</div>
-            <div class="timeline-content">
-              <p class="timeline-company">DXC Technology</p>
-              <h3>Senior Software Engineer</h3>
-              <p>
-                負責 Android／iOS 應用、系統分析與設計、信用卡交易及支付加解密整合；
-                並參與 Python 行動裝置自動化測試與離線 CI/CD 流程。
-              </p>
-              <ul class="tag-list">
-                <li>Android</li><li>iOS</li><li>Payment</li><li>System Design</li><li>CI/CD</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="timeline-item">
-            <div class="timeline-date">2022.01 — 2022.07</div>
-            <div class="timeline-content">
-              <p class="timeline-company">PChome Online Inc.</p>
-              <h3>Software Engineer</h3>
-            </div>
-          </li>
-
-          <li class="timeline-item">
-            <div class="timeline-date">2019.07 — 2021.12</div>
-            <div class="timeline-content">
-              <p class="timeline-company">21 Financial Technology Co., Ltd.</p>
-              <h3>Software Engineer</h3>
-            </div>
-          </li>
-
-          <li class="timeline-item">
-            <div class="timeline-date">2018.12 — 2019.06</div>
-            <div class="timeline-content">
-              <p class="timeline-company">ShanYing Technology Co., Ltd.</p>
-              <h3>Software Engineer</h3>
-            </div>
-          </li>
-
-          <li class="timeline-item">
-            <div class="timeline-date">2017.08 — 2018.11</div>
-            <div class="timeline-content">
-              <p class="timeline-company">DAYEH TAKASHIMAYA DEPARTMENT STORE, INC.</p>
-              <h3>MIS Engineer</h3>
-            </div>
-          </li>
-        </ol>
       </div>
     </section>
 
-    <section class="section section-dark" id="project">
+    <section class="project-section" id="project">
       <div class="container">
-        <div class="section-heading section-heading-dark">
-          <div>
-            <p class="section-kicker">04 / Selected Project</p>
-            <h2>精選專案</h2>
-          </div>
+        <div class="project-head">
+          <p><span>04</span> Selected Project</p>
           <p>具完整產品流程與自架部署的代表作品。</p>
         </div>
-
         <article class="project-card">
           <div class="project-copy">
             <p class="project-label">Featured · 2025 — Now</p>
-            <h3>What to Eat</h3>
-            <p>
-              跨平台餐廳抽籤應用，整合 Notion 資料同步、隨機推薦與營業日規則，
-              並以 PostgreSQL 及 Docker 建置自架後端服務。
-            </p>
+            <h2>What<br>to Eat</h2>
+            <p>跨平台餐廳抽籤應用，整合 Notion 資料同步、隨機推薦與營業日規則，並以 PostgreSQL 及 Docker 建置自架後端服務。</p>
             <ul class="project-points">
               <li>Flutter 跨平台介面與狀態管理</li>
               <li>Notion 資料同步與營業規則處理</li>
               <li>PostgreSQL 資料層與 Docker 部署</li>
             </ul>
-            <ul class="tag-list tag-list-dark">
-              <li>Flutter</li><li>Dart</li><li>PostgreSQL</li><li>Docker</li><li>Notion API</li>
-            </ul>
+            <ul class="tag-list tag-list-dark"><li>Flutter</li><li>Dart</li><li>PostgreSQL</li><li>Docker</li><li>Notion API</li></ul>
           </div>
-
           <div class="project-visual" aria-hidden="true">
+            <span class="project-stamp">EAT<br>WELL</span>
             <div class="phone">
               <div class="phone-notch"></div>
               <p>WHAT TO EAT</p>
@@ -285,32 +207,29 @@
     </section>
 
     <section class="section" id="education">
-      <div class="container two-column">
-        <div>
-          <p class="section-kicker">05 / Education</p>
-          <h2>學歷</h2>
-        </div>
-        <article class="education-card">
+      <div class="container editorial-grid">
+        <div class="section-label"><span>05</span><p>Education</p></div>
+        <div class="section-content education-row">
           <div>
-            <h3>Tamkang University</h3>
-            <p>Bachelor’s Degree · Computer Science / Information Technology</p>
+            <h2>Tamkang<br>University</h2>
+            <p>Bachelor’s Degree<br>Computer Science / Information Technology</p>
           </div>
-          <span>2013.09 — 2017.06</span>
-        </article>
+          <span class="education-date">2013.09 — 2017.06</span>
+        </div>
       </div>
     </section>
 
     <section class="contact" id="contact">
-      <div class="container contact-inner">
-        <div>
-          <p class="section-kicker">06 / Contact</p>
-          <h2>有產品想做，<br>我們來聊聊。</h2>
-          <p>行動應用、支付整合、Flutter 跨平台開發與自架後端服務。</p>
-        </div>
-        <div class="contact-actions">
-          <a class="button button-light" href="https://www.linkedin.com/in/ben-xiao-303183190/" target="_blank" rel="noreferrer">LinkedIn 聯絡我</a>
-          <a class="button button-outline-light" href="https://github.com/ben060788" target="_blank" rel="noreferrer">查看 GitHub</a>
-          <button class="button button-outline-light" type="button" data-print>列印／儲存 PDF</button>
+      <div class="container">
+        <p class="contact-label"><span>06</span> Contact</p>
+        <h2>有產品想做，<br>我們來聊聊<span aria-hidden="true">.</span></h2>
+        <div class="contact-bottom">
+          <p>行動應用、支付整合、Flutter 跨平台開發<br>與自架後端服務。</p>
+          <div class="contact-actions">
+            <a class="button button-light" href="https://www.linkedin.com/in/ben-xiao-303183190/" target="_blank" rel="noreferrer">LinkedIn 聯絡我 ↗</a>
+            <a class="button button-outline" href="https://github.com/ben060788" target="_blank" rel="noreferrer">查看 GitHub ↗</a>
+            <button class="button button-outline" type="button" data-print>列印／儲存 PDF</button>
+          </div>
         </div>
       </div>
     </section>
@@ -319,6 +238,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>© <span data-year></span> Ben Xiao</span>
+      <span>HTML · CSS · JavaScript</span>
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
